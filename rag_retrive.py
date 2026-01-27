@@ -42,7 +42,7 @@ def main():
         distance = result["distance"]
         content = getattr(chunk, "page_content", str(chunk))
         print(f"  [{i}] Distance: {distance:.4f}")
-        print(f"      {content[:150]}...\n")
+        print(f"      {content[:500]}...\n")
 
 
 if __name__ == "__main__":

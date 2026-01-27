@@ -116,7 +116,7 @@ pip install python-dotenv
 Run the main entry point:
 
 ```bash
-python rag_retrive.py
+python rag_retrive.py or  python .\rag_retrive.py
 ```
 
 This will:

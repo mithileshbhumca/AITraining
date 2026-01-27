@@ -4,7 +4,7 @@ from typing import List
 import numpy as np
 from sentence_transformers import SentenceTransformer
 
-
+# https://huggingface.co/sentence-transformers
 class EmbeddingModel:
     """Handles encoding text to embeddings."""
 
